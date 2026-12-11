@@ -428,12 +428,12 @@
   const joinPt = a => a.length < 2 ? (a[0] || '') : a.slice(0, -1).join(', ') + ' e ' + a[a.length - 1];
 
   function priceFor(x) {
-    if (x.includes('anim')) return ['Site animado', 'R$ 4.000'];
-    return x.length >= 2 ? ['Site completo', 'R$ 1.200'] : ['Página única', 'R$ 300'];
+    if (x.includes('anim')) return ['Site animado', 'R$ 997'];
+    return x.length >= 2 ? ['Site completo', 'R$ 497'] : ['Página única', 'R$ 197'];
   }
 
   // o preço sobe ou desce contando, em vez de trocar de uma vez
-  let priceNow = 300, priceRaf = null;
+  let priceNow = 197, priceRaf = null;
   function countPrice(label, animate) {
     const el = $('#pk-price');
     const to = +label.replace(/\D/g, '');
@@ -982,7 +982,7 @@
     $('#pm-title').textContent = $('h3', work).textContent;
     $('#pm-desc').textContent = $('.work-meta p:last-child', work).textContent;
     $('#pm-list').innerHTML = PM_FEATURES[key].map(t => `<li>${t}</li>`).join('');
-    $('#pm-pack').innerHTML = 'Um site assim sai no pacote <b>Site completo</b>, a partir de <b>R$ 1.200</b>.';
+    $('#pm-pack').innerHTML = 'Um site assim sai no pacote <b>Site completo</b>, a partir de <b>R$ 497</b>.';
     $('#pm-cta').href = waLink(`Oi David! Vi o projeto ${$('h3', work).textContent} no seu portfólio e quero um site assim para o meu negócio.`);
     pmFrom = work;
     const gap = innerWidth - document.documentElement.clientWidth;
